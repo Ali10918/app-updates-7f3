@@ -1,1 +1,8 @@
-{"versionCode": 9, "versionName": "1.8", "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64", "sha256": "60180875c3cac947d56bfd86d0e13db28624e8f97b0a9460dec486f32e731336", "size": 189490, "notes": "إعادة تصميم عرض الخبر: ورقة سفلية قابلة للسحب والتمرير، RTL سليم بلا قص، تبويبات نظيفة، صورة 16:9، بوابة صلة أشد"}
+{
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
+  "sha256": "d7ca7e60deac73c12e8f9517c02cd6af01e4a1439ce15a44a3ed885704d7319a",
+  "size": 189490,
+  "notes": "إصلاح فاحص التحديثات: زر تنزيل وتثبيت بارز يعمل فعليًا مع شريط تقدم ورسائل خطأ واضحة وزر إعادة محاولة"
+}
