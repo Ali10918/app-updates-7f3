@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "d7ca7e60deac73c12e8f9517c02cd6af01e4a1439ce15a44a3ed885704d7319a",
-  "size": 189490,
-  "notes": "إصلاح فاحص التحديثات: زر تنزيل وتثبيت بارز يعمل فعليًا مع شريط تقدم ورسائل خطأ واضحة وزر إعادة محاولة"
+  "sha256": "21fff646ed7cf3d006f357f656bf34327566aa5506e7c6b74c2fcaba5192ed1d",
+  "size": 193667,
+  "notes": "مراجعة أمان شاملة: HTTPS فقط، منع العناوين الداخلية، حد طلبات، حماية XSS وCSP، سجل نشاط وأمان، وإصلاح نسبة خبر تل أبيب"
 }
