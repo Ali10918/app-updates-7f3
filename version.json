@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "496d7e1177d2c6b817046e2e61e63da77234af2acaff7b16a14d9c38b664e4b6",
-  "size": 164934,
-  "notes": "إصلاح مؤشر MGRS والشعار والرصد، شريط جانبي عمودي، توقيع AboHOOSEEN، تموضع أدق وموقع معمم موسوم"
+  "sha256": "157efc52ae60f7a2aaa48c1121abf28e5b4c791ec7acf6e8f1c93387bc6373b7",
+  "size": 177222,
+  "notes": "قاعدة بيانات محلية كاملة على الهاتف بلا حساب خارجي: أرشيف بلا سقف وبحث عربي ونسخ احتياطي تصدير واستيراد"
 }
