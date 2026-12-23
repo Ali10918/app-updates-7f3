@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "dbaec4cfb325dee89ffcec8fd4f2b541cbd817441c1b7a6d6b7eda0a3af1c44f",
-  "size": 197763,
-  "notes": "علم سوريا الجديد، حركة أخف وأسرع، تصميم هادئ وأزرار جديدة، تصنيف ودمج أدق، تخزين أوسع وصحة مصادر"
+  "sha256": "496d7e1177d2c6b817046e2e61e63da77234af2acaff7b16a14d9c38b664e4b6",
+  "size": 164934,
+  "notes": "إصلاح مؤشر MGRS والشعار والرصد، شريط جانبي عمودي، توقيع AboHOOSEEN، تموضع أدق وموقع معمم موسوم"
 }
