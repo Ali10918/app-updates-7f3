@@ -2,7 +2,7 @@
   "versionCode": 18,
   "versionName": "2.7",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "cc5283a988a448dda6bb38a4ff5b6f0ebb96f73755556f8169027227520dea80",
+  "sha256": "da9be7c69cfb56e213134ca218415e9f086c395379ecc432148245fe3b637110",
   "size": 451789,
   "notes": "إصلاح التجميع والقائمة الجانبية المخفية وغرفة العمليات داخلها، تحليل بفرضيات وسيناريوهات وسجل توقعات، زلازل USGS وبقع FIRMS بمفتاحك"
 }
