@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "ac0b28e394fe1db1ca735b4cc7e70272b7750825f755573d5f53d66849b7143a",
-  "size": 427213,
-  "notes": "خانة تحليل عميق: تقرير مختصر لكل محافظة وجهة ومكان، سيناريوهات ومؤشرات إنذار، ديموغرافيا موثقة، حزم تحليل من Muse، رموز وأشرطة أصغر"
+  "sha256": "9b3cd7f95a57e8e88143d598d4683231012104d639ac4887724ac83fbdb2a40d",
+  "size": 443597,
+  "notes": "غرفة عمليات وتحقق وإنذار مبكر، موقع خبر أدق بدرجة ظاهرة، مصادر مفتوحة GDELT وReliefWeb، طيران adsb.fi وadsb.lol وOpenSky بمسارات، سفن AIS بمفتاحك، إعدادات مبوبة"
 }
