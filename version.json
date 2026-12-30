@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "9b3cd7f95a57e8e88143d598d4683231012104d639ac4887724ac83fbdb2a40d",
-  "size": 443597,
-  "notes": "غرفة عمليات وتحقق وإنذار مبكر، موقع خبر أدق بدرجة ظاهرة، مصادر مفتوحة GDELT وReliefWeb، طيران adsb.fi وadsb.lol وOpenSky بمسارات، سفن AIS بمفتاحك، إعدادات مبوبة"
+  "sha256": "cc5283a988a448dda6bb38a4ff5b6f0ebb96f73755556f8169027227520dea80",
+  "size": 451789,
+  "notes": "إصلاح التجميع والقائمة الجانبية المخفية وغرفة العمليات داخلها، تحليل بفرضيات وسيناريوهات وسجل توقعات، زلازل USGS وبقع FIRMS بمفتاحك"
 }
