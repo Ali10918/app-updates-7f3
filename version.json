@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "157efc52ae60f7a2aaa48c1121abf28e5b4c791ec7acf6e8f1c93387bc6373b7",
-  "size": 177222,
-  "notes": "قاعدة بيانات محلية كاملة على الهاتف بلا حساب خارجي: أرشيف بلا سقف وبحث عربي ونسخ احتياطي تصدير واستيراد"
+  "sha256": "90c69698392e0b19ae509bda9c7e59737ba0c2bcaf0815e560ad8cc6655f8e57",
+  "size": 419021,
+  "notes": "خريطة حديثة متجهة وأنماط متعددة، إصلاح تداخل الشريط مع البحث، تشخيص ومزامنة ونسخة مشفرة، صندوق تحقق، خط أساس وتحليل، مناطق مراقبة وخط زمني"
 }
