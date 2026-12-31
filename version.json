@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "d7c5fe773c298948ba55b14605dcfe1c1b8169faf2aaec93ca287c7643647bed",
+  "sha256": "5c901219d1d26613602c76d7ad6389d14633881da5d12afd373953e32b20b2c7",
   "size": 464077,
-  "notes": "السفن تعمل فورًا بلا حساب ولا مفتاح من Open Waters AIS: أيقونات وتفاصيل ومسار، والقديم رمادي موسوم بعمره"
+  "notes": "إصلاح زر القائمة الذي كان مخفيًا، خريطة نظيفة بالأحداث فقط وكبس فئة يعرضها وحدها، تجميع أيقونات وتخفيف التقطع"
 }
