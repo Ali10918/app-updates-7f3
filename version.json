@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apk_b64_url": "https://raw.githubusercontent.com/Ali10918/app-updates-7f3/main/app.apk.b64",
-  "sha256": "c431138bde72b33dd6e6e52f4a50965978fc073626ac52aa71973dcbd7ef1d88",
-  "size": 459981,
-  "notes": "خريطة كرة ثلاثية بصور أقمار ملء الشاشة وزر مينيو واحد يمينًا وكل شيء داخله: أحداث وطائرات وسفن وأقمار وزلازل وحرائق وكاميرات وتحليل وكل الطبقات مفعلة دائمًا، وقنوات تيليجرام بالفئات بلا توكن"
+  "sha256": "d7c5fe773c298948ba55b14605dcfe1c1b8169faf2aaec93ca287c7643647bed",
+  "size": 464077,
+  "notes": "السفن تعمل فورًا بلا حساب ولا مفتاح من Open Waters AIS: أيقونات وتفاصيل ومسار، والقديم رمادي موسوم بعمره"
 }
